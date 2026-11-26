@@ -1,5 +1,5 @@
 # 👋 Hi, I'm Saurabh Bisht
-**Full Stack Developer | C++ Programmer | AI Enthusiast**
+**Aspiring Software Developer | C++ Programmer | AI Enthusiast**
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=0A66C2&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;350%2B+DSA+Problems+Solved;AI+%26+ML+Enthusiast;MERN+Stack+Developer;Open+Source+Learner" />
@@ -11,7 +11,7 @@
 
 - 🎓 B.Tech CSE @ Graphic Era Hill University (2023–2027) | CGPA: **8.73**
 - 💻 Full Stack Developer with strong backend + system design understanding
-- 🧠 Solved **450+ DSA problems** across platforms
+- 🧠 Solved **500+ DSA problems** across platforms
 - 🚀 Passionate about **AI-powered applications & scalable systems**
 - 🌱 Currently exploring **Gen AI & AI integrations**
 - 🎯 Actively looking for **opportunities to implement knowledge for production**
@@ -39,11 +39,11 @@
 
 ## 🏆 Achievements
 
-- 🥇 Student of the Year (Class 12)
-- 📊 Solved **450+ DSA Problems**
+- 🏆Academic Excellence & Leadership
+- 📊 Solved **500+ DSA Problems**
 - 🧠 Completed **Machine Learning by Andrew Ng (Coursera),AWS Cloud,Database management(NPTEL),GEN AI(Udemy)**
-- 🏆 Participated in **5+ Hackathons**
-- 👨‍💻 Led team-based development projects
+- 🏆 Hackathon Excellence – **5+ Competitions**
+- 👨‍💻 Demonstrated Leadership in Team-Based Projects
 
 ---
 
