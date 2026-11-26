@@ -2,7 +2,7 @@
 **Aspiring Software Developer | C++ Programmer | AI Enthusiast**
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=0A66C2&center=true&vCenter=true&width=500&lines=Full+Stack+Developer;350%2B+DSA+Problems+Solved;AI+%26+ML+Enthusiast;MERN+Stack+Developer;Open+Source+Learner" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&color=0A66C2&center=true&vCenter=true&width=500&lines=Backend+Developer;500%2B+DSA+Problems+Solved;AI+%26+ML+Enthusiast;MERN+Stack+Developer;Open+Source+Learner" />
 </p>
 
 ---
